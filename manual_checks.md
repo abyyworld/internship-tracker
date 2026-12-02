@@ -1,4 +1,4 @@
-# Manual Check List — 2026-11-30
+# Manual Check List — 2026-12-02
 These are career hubs, not confirmed open jobs. Check the official page directly.
 Use the local cockpit or private autoapply database to record your decision; personal application history is not written to tracker.csv.
 
@@ -117,14 +117,13 @@ Use the local cockpit or private autoapply database to record your decision; per
 ## Sources that failed this run
 Roles previously seen only in these sources remain stale; they are not marked closed.
 
+- **Greenhouse/xAI**: HTTP Error 404: Not Found
 - **Greenhouse/Wayve**: HTTP Error 404: Not Found
 - **Greenhouse/DeepMind**: HTTP Error 404: Not Found
 - **Greenhouse/Kodiak**: degraded: parsed zero roles unexpectedly
-- **Greenhouse/Anduril**: The read operation timed out
 - **Greenhouse/Aurora Innovation**: HTTP Error 404: Not Found
 - **Greenhouse/Carbon Robotics**: HTTP Error 404: Not Found
-- **Greenhouse/Robinhood**: degraded: parsed zero roles unexpectedly
-- **Greenhouse/Reddit**: HTTP Error 429: Too Many Requests
+- **Greenhouse/SpaceX**: The read operation timed out
 - **Greenhouse/Aninebing**: HTTP Error 404: Not Found
 - **Greenhouse/Apera AI**: HTTP Error 404: Not Found
 - **Greenhouse/Artefact**: degraded: parsed zero roles unexpectedly
@@ -133,10 +132,11 @@ Roles previously seen only in these sources remain stale; they are not marked cl
 - **Greenhouse/Beamtherapeutics**: degraded: parsed zero roles unexpectedly
 - **Greenhouse/Carbonfuture**: HTTP Error 404: Not Found
 - **Greenhouse/Cclfg**: degraded: parsed zero roles unexpectedly
-- **Greenhouse/Cortex**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Doctolib**: HTTP Error 404: Not Found
-- **Greenhouse/Emoneyadvisor**: HTTP Error 429: Too Many Requests
-- **Greenhouse/Encoura**: HTTP Error 429: Too Many Requests
+- **Greenhouse/Emergentlabsinc**: HTTP Error 429: Too Many Requests
+- **Greenhouse/Maven Securities**: HTTP Error 429: Too Many Requests
+- **Greenhouse/Encora10**: HTTP Error 429: Too Many Requests
+- **Greenhouse/Energycx**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Energysolutions**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Engelhart**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Engineersgate**: HTTP Error 429: Too Many Requests
@@ -404,6 +404,7 @@ Roles previously seen only in these sources remain stale; they are not marked cl
 - **Greenhouse/Cadence Solutions**: HTTP Error 429: Too Many Requests
 - **Greenhouse/PlayStation**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Southernpovertylawcenter**: HTTP Error 429: Too Many Requests
+- **Greenhouse/Sparksoft**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Spcareers**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Springboard**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Star Catcher**: HTTP Error 429: Too Many Requests
@@ -423,6 +424,7 @@ Roles previously seen only in these sources remain stale; they are not marked cl
 - **Greenhouse/TaxRise**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Tebra**: HTTP Error 429: Too Many Requests
 - **Greenhouse/TeleTracking**: HTTP Error 429: Too Many Requests
+- **Greenhouse/Tensordyne**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Tenstorrent**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Tenstreet**: HTTP Error 429: Too Many Requests
 - **Greenhouse/National Information Solutions Cooperative**: HTTP Error 429: Too Many Requests
@@ -474,7 +476,9 @@ Roles previously seen only in these sources remain stale; they are not marked cl
 - **Greenhouse/Xtillion**: HTTP Error 429: Too Many Requests
 - **Greenhouse/ZipRecruiter**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Zone 5 Technologies**: HTTP Error 429: Too Many Requests
+- **Greenhouse/Zynga**: HTTP Error 429: Too Many Requests
 - **Ashby/1Password**: degraded: parsed zero roles unexpectedly
+- **Ashby/Cursor**: HTTP Error 404: Not Found
 - **Ashby/Alpic**: HTTP Error 404: Not Found
 - **Ashby/Arch**: HTTP Error 404: Not Found
 - **Ashby/Beaconsoftware**: HTTP Error 404: Not Found
@@ -484,9 +488,11 @@ Roles previously seen only in these sources remain stale; they are not marked cl
 - **Ashby/EvenUp**: HTTP Error 404: Not Found
 - **Ashby/Firetiger**: HTTP Error 404: Not Found
 - **Ashby/Genmo**: HTTP Error 404: Not Found
+- **Ashby/Graphite**: HTTP Error 404: Not Found
 - **Ashby/Hawkeyeinnovations**: degraded: parsed zero roles unexpectedly
 - **Ashby/Lime**: HTTP Error 404: Not Found
 - **Ashby/Mach Industries**: HTTP Error 404: Not Found
+- **Ashby/Medscout**: HTTP Error 404: Not Found
 - **Ashby/Nectar Social**: HTTP Error 404: Not Found
 - **Ashby/Norm Ai**: HTTP Error 404: Not Found
 - **Ashby/Oso**: HTTP Error 404: Not Found
@@ -494,7 +500,6 @@ Roles previously seen only in these sources remain stale; they are not marked cl
 - **Ashby/Revel**: degraded: parsed zero roles unexpectedly
 - **Ashby/Skyband Systems**: HTTP Error 404: Not Found
 - **Ashby/Strava**: degraded: parsed zero roles unexpectedly
-- **Ashby/Sunnydata**: HTTP Error 404: Not Found
 - **Ashby/Superhuman**: HTTP Error 404: Not Found
 - **Ashby/Tensorwave**: degraded: parsed zero roles unexpectedly
 - **Ashby/Tilderesearch**: HTTP Error 404: Not Found
@@ -503,16 +508,5 @@ Roles previously seen only in these sources remain stale; they are not marked cl
 - **Lever/Mistral AI**: HTTP Error 404: Not Found
 - **Lever/Shield AI**: degraded: parsed zero roles unexpectedly
 - **Lever/Chef Robotics**: HTTP Error 404: Not Found
-- **Lever/Robust AI**: The read operation timed out
-- **Lever/Bloom & Wild Group**: The read operation timed out
 - **Lever/CesiumAstro**: HTTP Error 404: Not Found
-- **Lever/Sur La Table**: The read operation timed out
-- **Lever/Fluxergy**: The read operation timed out
-- **Lever/Humble Robotics**: The read operation timed out
-- **Lever/Immuta**: The read operation timed out
-- **Lever/🔥 Tinder**: The read operation timed out
-- **Lever/Meds**: The read operation timed out
-- **Lever/Multiply Labs**: The read operation timed out
-- **Lever/Protective Life**: The read operation timed out
 - **Lever/Simbe Robotics**: HTTP Error 404: Not Found
-- **Lever/Veeva Systems**: The read operation timed out
