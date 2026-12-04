@@ -1,14 +1,14 @@
 # 🎯 Universal Academic & Career Tracker — Internships · Research · PhD · New Grad
 
 <p align="center">
-  <a href="https://abyyworld.github.io/internship-tracker/"><img alt="Open the tracker — 4571 open postings" src="https://img.shields.io/badge/Open%20the%20tracker-4571%20open%20postings-1f6feb?style=for-the-badge&labelColor=0d1117"></a>
+  <a href="https://abyyworld.github.io/internship-tracker/"><img alt="Open the tracker — 4520 open postings" src="https://img.shields.io/badge/Open%20the%20tracker-4520%20open%20postings-1f6feb?style=for-the-badge&labelColor=0d1117"></a>
   <a href="https://abyyworld.github.io/internship-tracker/studio.html"><img alt="Tailor my CV — in the browser" src="https://img.shields.io/badge/Tailor%20my%20CV-in%20the%20browser-2ea043?style=for-the-badge&labelColor=0d1117"></a>
 </p>
 
 <p align="center"><b><a href="https://abyyworld.github.io/internship-tracker/">https://abyyworld.github.io/internship-tracker/</a></b><br>
 Search and filter every posting, then tailor your CV for one — in the browser, on a phone, with nothing to install.</p>
 
-> Last verified run: **2026-12-03** · **4571 verified-open postings** · **153 research / PhD / postdoc positions**
+> Last verified run: **2026-12-04** · **4520 verified-open postings** · **157 research / PhD / postdoc positions**
 
 This tracker watches community internship boards and official Greenhouse, Ashby, and Lever feeds. Career hubs and forecast programmes are kept separate from real postings. Unknown work-authorisation or sponsorship data means **review required**, never assumed eligible.
 
@@ -43,99 +43,99 @@ The GitHub repository never receives the private profile, fact bank, API keys, d
 
 Pressing **Generate suggestions** sends the selected job description and master CV text to the configured endpoint through the user's own account. Merely opening the editor, editing by hand, or exporting a PDF makes no network call. Pointing the editor at a local model means the CV never leaves the machine at all.
 
-> ⚠️ **1466 previously seen roles are stale because at least one source failed or was not checked. They were not marked closed.**
+> ⚠️ **1479 previously seen roles are stale because at least one source failed or was not checked. They were not marked closed.**
 
 ## At a glance
 
 | Metric | Count |
 |--|--:|
-| Verified-open postings | 4571 |
-| Roles discovered today | 124 |
-| New verified postings | 124 |
-| Research / PhD / postdoc positions | 153 |
-| Elite tier | 310 |
-| High tier | 369 |
-| Eligibility still needs review | 4570 |
+| Verified-open postings | 4520 |
+| Roles discovered today | 106 |
+| New verified postings | 106 |
+| Research / PhD / postdoc positions | 157 |
+| Elite tier | 313 |
+| High tier | 366 |
+| Eligibility still needs review | 4519 |
 | Deadlines within 10 days | 0 |
 
-**By category:** Software Engineering 2364 · Robotics & Embodied AI 463 · Security 364 · AI / ML 310 · Data 279 · Quant / Finance 239 · Systems & Infra 234 · Hardware / EE 207 · Computational Science 100 · HCI / XR 11
+**By category:** Software Engineering 2345 · Robotics & Embodied AI 463 · Security 360 · AI / ML 290 · Data 275 · Quant / Finance 238 · Systems & Infra 229 · Hardware / EE 207 · Computational Science 102 · HCI / XR 11
 
-**By region:** US 3750 · Canada 226 · UK 150 · Unknown 118 · Singapore 39 · Remote 38 · France 33 · Germany 32 · US / Canada 26 · Switzerland 16 · Netherlands 15 · Hong Kong 10 · US / Austria 10 · Spain 9 · Ireland 9 · Brazil 9 · Poland 8 · US / Australia 8 · China 7 · Taiwan 5 · Belgium 5 · China / Hong Kong 4 · Italy 4 · US / UK 3 · Serbia 3 · South Korea 3 · India 3 · US / Mexico 3 · Australia 2 · US / Global 2 · Singapore / China / Hong Kong / Australia 2 · Denmark 2 · Global 2 · Mexico 2 · UK / Singapore 2 · Singapore / China / Hong Kong 1 · US / France / Singapore / Hong Kong 1 · Sweden 1 · US / Italy 1 · Austria 1 · US / Germany 1 · US / Belgium 1 · UK / Netherlands / Singapore 1 · Canada / UK 1 · UAE 1 · US / UK / Germany 1
+**By region:** US 3703 · Canada 221 · UK 148 · Unknown 118 · Remote 41 · Singapore 38 · France 36 · Germany 30 · US / Canada 26 · Switzerland 16 · Netherlands 15 · Hong Kong 9 · Ireland 9 · Brazil 9 · Spain 9 · US / Austria 9 · Poland 8 · US / Australia 8 · China 7 · Taiwan 5 · India 5 · Belgium 5 · China / Hong Kong 4 · Italy 4 · Serbia 3 · South Korea 3 · US / Mexico 3 · US / UK 2 · Australia 2 · US / Global 2 · Singapore / China / Hong Kong / Australia 2 · Denmark 2 · Global 2 · Mexico 2 · UK / Singapore 2 · US / UK / Netherlands / Hong Kong / Australia 1 · Singapore / China / Hong Kong 1 · US / France / Singapore / Hong Kong 1 · Sweden 1 · US / Italy 1 · Austria 1 · US / Germany 1 · US / Belgium 1 · UK / Netherlands / Singapore 1 · Canada / UK 1 · UAE 1 · US / UK / Germany 1
 
-**By degree evidence:** Unknown 3627 · Undergraduate eligible 497 · PhD 201 · Advanced/unknown 200 · Masters 46
+**By degree evidence:** Unknown 3591 · Undergraduate eligible 500 · PhD 204 · Advanced/unknown 175 · Masters 50
 
-## Newly opened (124)
+## Newly opened (106)
 
 | Company | Role | Category | Region | Term | Eligibility |
 |--|--|--|--|--|--|
-| **NVIDIA** | [Software Engineer Intern, AI Inference Systems](https://go.vansh.nyc/1PF?s=y) | Software Engineering | Canada | Summer 2027 | review required |
-| **NVIDIA** | [Software Engineering Intern, AI Inference Systems](https://go.vansh.nyc/1Pq?s=y) | Software Engineering | Canada | Summer 2027 | review required |
-| **Qube Research and Technologies** | [FPGA Engineering Intern](https://go.vansh.nyc/1Q2?s=y) | Hardware / EE | US | Summer 2027 | review required |
-| **🔥 NVIDIA** | [Deep Learning Software Engineer Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1?utm_source=Simplify&ref=Simplify) | AI / ML | Canada | Summer 2027 | review required |
-| **🔥 NVIDIA** | [Software Engineer Intern - AI Inference Systems](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447?utm_source=Simplify&ref=Simplify) | Software Engineering | Canada | Summer 2027 | review required |
-| **Graphcore** | [Cloud Software Engineering Intern](https://job-boards.greenhouse.io/graphcore/jobs/8959826002) | Software Engineering | Poland | Unknown | review required |
-| **Qualcomm** | [AI/ML Research Intern - Autonomous Agents](https://qualcomm.eightfold.ai/careers/job/446722470696?utm_source=Simplify&ref=Simplify) | Software Engineering | Canada | Ambiguous | review required |
-| **Samsung Research America** | [AI Wireless Research Intern 🎓](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002?utm_source=Simplify&ref=Simplify) | Software Engineering | US | Ambiguous | review required |
-| **Sierra Space** | [Intern Test Engineering - Test Engineering](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Test-Engineering_R26634-1?utm_source=Simplify&ref=Simplify) | Software Engineering | US | Summer 2027 | review required |
-| **🔥 Tesla** | [CAE Engineer Intern - Drive Systems](https://www.tesla.com/careers/search/job/291767?utm_source=Simplify&ref=Simplify) | Software Engineering | US | Ambiguous | review required |
-| **🔥 Tesla** | [Electronic Design Engineer Intern - Electronic Systems - Vehicle Engineering](https://www.tesla.com/careers/search/job/291570?utm_source=Simplify&ref=Simplify) | Software Engineering | US | Ambiguous | review required |
-| **84 Lumber** | [Business Intelligence Intern](https://go.vansh.nyc/1Qm?s=y) | Data | US | Summer 2027 | review required |
-| **Arcesium** | [Enterprise Technology Engineer Intern](https://go.vansh.nyc/1Q5?s=y) | Software Engineering | US | Summer 2027 | review required |
-| **Arkansas Blue Cross** | [Data Integration Developer Intern](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897?utm_source=Simplify&ref=Simplify) | Software Engineering | US | Ambiguous | review required |
-| **Astro Mechanica** | [Aerodynamics Engineer \(Early Career\)](https://jobs.ashbyhq.com/Astro-Mechanica/3211c29b-caac-427a-9f8d-1e5e60f7684d) | Computational Science | US | None | review required |
-| **Astro Mechanica** | [Airframe Build Engineer \(Early Career\)](https://jobs.ashbyhq.com/Astro-Mechanica/690589a3-436c-4f23-b91a-94cb0389e17b) | Computational Science | US | None | review required |
-| **Atlassian** | [Financial Data Analyst Intern](https://go.vansh.nyc/1Py?s=y) | Software Engineering | US | Summer 2027 | review required |
-| **Bank of China USA** | [Information/Cybersecurity Intern, ADC/RSD](https://go.vansh.nyc/1ON?s=y) | Security | US | Summer 2027 | review required |
-| **Bosch Home Comfort** | [AI Research Intern 🎓](https://jobs.smartrecruiters.com/BoschGroup/744000164843655?utm_source=Simplify&ref=Simplify) | Software Engineering | US | Ambiguous | review required |
-| **Boston Dynamics** | [Electrical Engineer Co-op](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Electrical-Engineer-Co-Op_R3432?utm_source=Simplify&ref=Simplify) | Robotics &amp; Embodied AI | US | Ambiguous | review required |
-| **Buena** | [GTM Engineering Intern \(m/f/d\)](https://jobs.ashbyhq.com/buena/f9f14e4e-6ed3-4d44-8b69-09b248f82b22) | Software Engineering | Germany | None | review required |
-| **Burgessniple** | [Mechanical Engineering Intern](https://job-boards.greenhouse.io/burgessniple/jobs/4525774009) | Software Engineering | US | None | review required |
-| **Caesars Entertainment** | [SOC Cybersecurity Intern](https://go.vansh.nyc/1QQ?s=y) | Security | US | Summer 2027 | review required |
-| **Calamos Investments** | [Information Technology Research and Development Intern](https://go.vansh.nyc/1QR?s=y) | Software Engineering | US | Summer 2027 | review required |
-| **Calico Labs** | [Machine Learning and Genomics Intern 🎓](https://www.calicolabs.com/careers/?gh_jid=8967953002&utm_source=Simplify&ref=Simplify) | AI / ML | US | Ambiguous | review required |
-| **Calico Labs** | [Machine Learning for Medical Imaging and Genetics in Human Cohorts Intern 🎓](https://www.calicolabs.com/careers/?gh_jid=8967959002&utm_source=Simplify&ref=Simplify) | AI / ML | US | Ambiguous | review required |
-| **Calico Labs** | [Machine Learning for Molecule Design Intern 🎓](https://www.calicolabs.com/careers/?gh_jid=8967962002&utm_source=Simplify&ref=Simplify) | AI / ML | US | Ambiguous | review required |
-| **Calpion/Plutus Health** | [AI Engineering Intern, Python &amp; Agentic AI](https://go.vansh.nyc/1OS?s=y) | Software Engineering | US | Summer 2027 | review required |
-| **Capital One** | [Software Engineer New Grad - Card Expansion](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Associate--Software-Engineer--New-Grad-Card-Expansion_R1006041?utm_source=Simplify&ref=Simplify) | Software Engineering | Canada | New Grad 2026 | review required |
-| **Celestica** | [AI Agent Developer and Sales Enablement Intern](https://go.vansh.nyc/1QW?s=y) | Software Engineering | Canada | Summer 2027 | review required |
-| **Celestica** | [Development Engineer Intern](https://go.vansh.nyc/1PB?s=y) | Software Engineering | US | Summer 2027 | review required |
-| **Celestica** | [Development Engineer Intern](https://go.vansh.nyc/1OM?s=y) | Software Engineering | US | Summer 2027 | review required |
-| **Celestica** | [Student Intern, Analytics Centre of Excellence](https://go.vansh.nyc/1Qw?s=y) | Data | Canada | Summer 2027 | review required |
-| **Celonis** | [Intern AI &amp; Management Consulting \(Agentic Customer Journey\)](https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003) | Software Engineering | Spain | None | review required |
-| **Civil Design** | [GIS/Data Science Intern](https://go.vansh.nyc/1Qy?s=y) | Software Engineering | US | Summer 2027 | review required |
-| **Civil Design** | [GIS/Data Science Intern](https://go.vansh.nyc/1QA?s=y) | Software Engineering | US | Summer 2027 | review required |
-| **Civil Design** | [GIS/Data Science Intern](https://go.vansh.nyc/1Qx?s=y) | Software Engineering | US | Summer 2027 | review required |
-| **Clyde Companies** | [Business Intelligence Intern](https://go.vansh.nyc/1QC?s=y) | Data | US | Summer 2027 | review required |
-| **Constellation Energy** | [Data &amp; Digital Transformation Intern](https://go.vansh.nyc/1Ql?s=y) | Software Engineering | US | Summer 2027 | review required |
-| **Convoke** | [Software Engineer Intern](https://go.vansh.nyc/1Qs?s=y) | Software Engineering | US | Summer 2027 | review required |
-| **DataVisor** | [Data Scientist Entry Level - LLMs for Fraud Detection 🎓](https://apply.workable.com/datavisor-jobs/j/26662D53C4/apply?utm_source=Simplify&ref=Simplify) | Data | US | New Grad 2026 | review required |
-| **Diamond Foundry** | [Device Engineering Intern](https://jobs.lever.co/diamondfoundry/b1099358-52d2-42e6-b49b-b55f84a1cf8a/apply?utm_source=Simplify&ref=Simplify) | Security | US | Ambiguous | review required |
-| **Diamond Foundry** | [Front End Engineering Team Intern](https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85) | Security | US | None | review required |
-| **Diffuse Bio** | [ML Research Intern](https://go.vansh.nyc/1Qt?s=y) | Software Engineering | US | Summer 2027 | review required |
-| **EHC** | [BI/Data Warehousing Intern](https://go.vansh.nyc/1Q0?s=y) | Software Engineering | US | Summer 2027 | review required |
-| **Eaton** | [Software Development Intern](https://go.vansh.nyc/1Po?s=y) | Software Engineering | Canada | Summer 2027 | review required |
-| **Eaton** | [Software Quality Assurance Intern](https://go.vansh.nyc/1Pn?s=y) | Software Engineering | Canada | Summer 2027 | review required |
-| **Eli Lilly and Company** | [Customer Insights &amp; Analytics Data Engineering Intern](https://go.vansh.nyc/1Pg?s=y) | Data | US | Summer 2027 | review required |
-| **Eli Lilly and Company** | [Technology Intern](https://go.vansh.nyc/1Pf?s=y) | Software Engineering | US | Summer 2027 | review required |
-| **Emerson Electric** | [Hardware Engineering Intern, Digital 🛂](https://go.vansh.nyc/1Pi?s=y) | Software Engineering | US | Summer 2027 | work-rights review |
-| **Ericsson** | [Cybersecurity Intern 🛂](https://go.vansh.nyc/1Pp?s=y) | Security | US | Summer 2027 | work-rights review |
-| **Ericsson** | [Security Analyst Intern 🛂](https://go.vansh.nyc/1Q4?s=y) | Security | US | Summer 2027 | work-rights review |
-| **Esri** | [ArcGIS Product Engineering Intern](https://go.vansh.nyc/1OV?s=y) | Software Engineering | US | Summer 2027 | review required |
-| **Esri** | [Software Development Intern](https://go.vansh.nyc/1OW?s=y) | Software Engineering | US | Summer 2027 | review required |
-| **First PREMIER Bank** | [Software Development Intern](https://go.vansh.nyc/1Ph?s=y) | Software Engineering | US | Summer 2027 | review required |
-| **Garmin International** | [Software Engineer Intern](https://go.vansh.nyc/1Pt?s=y) | Software Engineering | US | Summer 2027 | review required |
-| **Gd Ais** | [Network Developer Intern 🇺🇸](https://go.vansh.nyc/1Pj?s=y) | Software Engineering | US | Summer 2027 | review required |
-| **Genentech** | [Summer Intern - AI for Drug Discovery](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1?utm_source=Simplify&ref=Simplify) | Computational Science | US | Summer | review required |
-| **General Dynamics Mission Systems** | [Software Engineer Entry Level](https://careers-gdms.icims.com/jobs/84313/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Software Engineering | US | New Grad 2026 | review required |
-| **General Dynamics Mission Systems, Inc.** | [Cybersecurity Defense and Resilience Intern 🇺🇸](https://go.vansh.nyc/1Pl?s=y) | Security | US | Summer 2027 | review required |
+| **Amazon** | [Software Engineering Intern](https://go.vansh.nyc/1Sa?s=y) | Software Engineering | US | Summer 2027 | review required |
+| **IMC Trading** | [2027 IMC PhD Fellowship](https://job-boards.eu.greenhouse.io/imc/jobs/5036172101) | Quant / Finance | US / UK / Netherlands / Hong Kong / Australia | 2027 | review required |
+| **🔥 Microsoft** | [Research Intern - AI for Digital Fabrication: Models, Materials and Machines 🎓](https://apply.careers.microsoft.com/careers/job/1970393557114605?utm_source=Simplify&ref=Simplify) | Software Engineering | US | Ambiguous | review required |
+| **🔥 NVIDIA** | [AI and Quant Devtech Engineer New Grad 🎓](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894?utm_source=Simplify&ref=Simplify) | Quant / Finance | US | 2027 | review required |
+| **🔥 NVIDIA** | [C++ Software Engineer New Grad - Chip Design Tools](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661?utm_source=Simplify&ref=Simplify) | Hardware / EE | US | 2027 | review required |
+| **🔥 NVIDIA** | [PhD Research Intern - User Simulation and Advanced Synthetic Data Generation 🎓](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933?utm_source=Simplify&ref=Simplify) | Software Engineering | US / Canada | Summer 2027 | review required |
+| **🔥 Tesla** | [Software Engineer Intern - Robotaxi](https://www.tesla.com/careers/search/job/291830?utm_source=Simplify&ref=Simplify) | Software Engineering | US | Ambiguous | review required |
+| **Sunday Robotics** | [Robotics Systems Engineering Intern - Spring 2027](https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50) | Robotics &amp; Embodied AI | US | Spring 2027 | review required |
+| **ASML** | [Electrical Connectivity Design Engineering Intern - Electronics Development](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209?utm_source=Simplify&ref=Simplify) | Software Engineering | US | Ambiguous | review required |
+| **AbbVie** | [Associate Data Engineer 1](https://jobs.smartrecruiters.com/AbbVie/3743990017239256?utm_source=Simplify&ref=Simplify) | Data | US | New Grad 2026 | review required |
+| **Analog Devices** | [Design Evaluation Engineer Intern - Summer 2027](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern---Summer-2027_R268555?utm_source=Simplify&ref=Simplify) | Software Engineering | US | Summer 2027 | review required |
+| **Aptura** | [AI Operations Intern](https://jobs.ashbyhq.com/aptura/ebad3d70-496d-4e81-a790-8674b0e9d147) | Software Engineering | UK | None | review required |
+| **Arkansas Blue Cross** | [Data Engineer Intern](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896?utm_source=Simplify&ref=Simplify) | Data | US | Ambiguous | review required |
+| **BCBST** | [Associate Data Engineer 1](https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187?utm_source=Simplify&ref=Simplify) | Data | US | New Grad 2026 | review required |
+| **Blue Cross Blue Shield of Massachusetts** | [Healthcare Data Analytics &amp; Cost Reporting Intern](https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112?utm_source=Simplify&ref=Simplify) | Data | US | Ambiguous | review required |
+| **Booz Allen Hamilton** | [Software Developer Intern, Games](https://go.vansh.nyc/1R3?s=y) | Software Engineering | US | Summer 2027 | review required |
+| **CARIAD** | [Engineer I Intern, VLA Data](https://go.vansh.nyc/1Rx?s=y) | Software Engineering | US | Summer 2027 | review required |
+| **CARIAD** | [Engineer Intern, VLA Triage &amp; Infrastructure Optimization](https://go.vansh.nyc/1RR?s=y) | Systems &amp; Infra | US | Summer 2027 | review required |
+| **CME Group** | [Data &amp; Analytics Intern](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094?utm_source=Simplify&ref=Simplify) | Data | US | Summer 2027 | review required |
+| **Cambridge Associates** | [Data Science &amp; AI Engineer Intern](https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493?utm_source=Simplify&ref=Simplify) | Software Engineering | US | Ambiguous | review required |
+| **Capula** | [Trading and Research Intern](https://go.vansh.nyc/1S9?s=y) | Quant / Finance | US | Summer 2027 | review required |
+| **Carrier Global** | [Digital Technology Intern 🛂](https://go.vansh.nyc/1RO?s=y) | Software Engineering | US | Summer 2027 | work-rights review |
+| **Chick-fil-A** | [Digital Transformation and Technology Software Engineer Intern - Summer 2027](https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Software Engineering | US | Summer 2027 | review required |
+| **Copeland** | [Information Technology Intern](https://go.vansh.nyc/1Ri?s=y) | Software Engineering | US | Summer 2027 | review required |
+| **Debutbiotech25** | [Research Associate II - Downstream Process Development](https://job-boards.greenhouse.io/debutbiotech25/jobs/5316111007) | Software Engineering | US | None | review required |
+| **Draper** | [Systems Engineer Intern](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1?utm_source=Simplify&ref=Simplify) | Systems &amp; Infra | US | Summer 2027 | review required |
+| **Ekimetrics** | [2027 Summer Internship July to Dec \(6 Months\) - Data Science &amp; Marketing Effectiveness, London](https://jobs.lever.co/ekimetrics/f7aff57b-db01-4101-8c13-354cb17def1b/apply?utm_source=Simplify&ref=Simplify) | Quant / Finance | UK | Summer 2027 | review required |
+| **Ericsson** | [Cybersecurity Intern 🛂](https://go.vansh.nyc/1Rb?s=y) | Security | US | Summer 2027 | work-rights review |
+| **FOX** | [Technology Intern](https://go.vansh.nyc/1Rj?s=y) | Software Engineering | US | Summer 2027 | review required |
+| **First Citizens BancShares** | [Model Risk/Validation Intern - Model Risk Management/Validation](https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Software Engineering | US | Ambiguous | review required |
+| **GE Aerospace** | [Digital Systems Engineering Intern 🛂](https://go.vansh.nyc/1RK?s=y) | Software Engineering | US | Summer 2027 | work-rights review |
+| **GE Appliances** | [AI Lab Co-op: Synthetic Crowds &amp; AI for Insights](https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-Louisville-KY/AI-Lab-Co-op-Synthetic-Crowds---AI-for-Insights_REQ-27474?utm_source=Simplify&ref=Simplify) | Software Engineering | US | Ambiguous | review required |
+| **General Dynamics Information Technology** | [Technical Writer / Data Analytics Analyst Intern](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170?utm_source=Simplify&ref=Simplify) | Data | US | Ambiguous | review required |
+| **Genuine Parts Company** | [Microsoft SQL Server DBA Intern](https://go.vansh.nyc/1R4?s=y) | Software Engineering | US | Summer 2027 | review required |
+| **Glencore** | [Industrial Placement Programme Intern - Commercial Engineering](https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5058411101?utm_source=Simplify&ref=Simplify) | Software Engineering | UK | Ambiguous | review required |
+| **GlobalFoundries** | [Commercial Data &amp; Insights Intern](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230?utm_source=Simplify&ref=Simplify) | Software Engineering | US | Summer 2027 | review required |
+| **Great American Insurance Group** | [Technical Product Management Intern](https://go.vansh.nyc/1RH?s=y) | Software Engineering | US | Summer 2027 | review required |
+| **HCSC** | [Infrastructure Engineer Intern](https://go.vansh.nyc/1R8?s=y) | Systems &amp; Infra | US | Summer 2027 | review required |
+| **HP Inc.** | [Software and Engineering Intern, Imaging and Print](https://go.vansh.nyc/1RJ?s=y) | Software Engineering | US | Summer 2027 | review required |
+| **Harmattan Ai** | [Computer Vision Intern - Obstacle Avoidance](https://jobs.ashbyhq.com/harmattan-ai/db6b2596-66a5-4dff-b006-37fa3e79b284) | Robotics &amp; Embodied AI | France | None | review required |
+| **Harmattan Ai** | [Machine Learning Engineer Intern - Agentic Drones](https://jobs.ashbyhq.com/harmattan-ai/c66fb1c8-fcf0-476f-97b6-884e01573b5e) | Robotics &amp; Embodied AI | France | None | review required |
+| **Harmattan Ai** | [Machine Learning Engineer Intern - Radar Processing](https://jobs.ashbyhq.com/harmattan-ai/4846ac49-5be0-4765-a1ff-7c55ed148dd9) | AI / ML | France | None | review required |
+| **Highmark Health** | [Enterprise Data Warehouse Systems enGen Undergraduate Intern](https://go.vansh.nyc/1R2?s=y) | Data | US | Summer 2027 | review required |
+| **Honeywell Aerospace** | [Software Engineer 1](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/130219?utm_source=Simplify&ref=Simplify) | Software Engineering | UK | New Grad 2026 | review required |
+| **Hyundai Motor Company** | [ADAS Software Engineer Intern](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Software Engineering | US | Summer 2027 | review required |
+| **Idaho National Laboratory** | [Computational Science and AI/SI Intern](https://go.vansh.nyc/1Rs?s=y) | Computational Science | US | Summer 2027 | review required |
+| **Illinois Tool Works** | [Software Engineering Intern, PWS](https://go.vansh.nyc/1RM?s=y) | Software Engineering | US | Summer 2027 | review required |
+| **Invitation Homes** | [Software Engineering Intern](https://go.vansh.nyc/1Sb?s=y) | Software Engineering | US | Summer 2027 | review required |
+| **Jabil** | [Software Engineer Intern - Power Electronics](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637?utm_source=Simplify&ref=Simplify) | Software Engineering | US | Ambiguous | review required |
+| **Johnson &amp; Johnson** | [AI/ML Intern](https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002?utm_source=Simplify&ref=Simplify) | Software Engineering | UK | Summer | review required |
+| **Johnson Controls** | [Digital Engineering Intern](https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Digital-Engineering-Intern_WD30286512?utm_source=Simplify&ref=Simplify) | Software Engineering | US | Ambiguous | review required |
+| **KLA** | [Applications Engineering Intern](https://go.vansh.nyc/1Rl?s=y) | Software Engineering | US | Summer 2027 | review required |
+| **Keysight Technologies** | [Machine Learning Engineer Intern 🎓](https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | AI / ML | US | Ambiguous | review required |
+| **Lazard** | [AI Engineer Intern](https://go.vansh.nyc/1Rt?s=y) | Software Engineering | US | Summer 2027 | review required |
+| **Los Alamos National Laboratory** | [Earth System Modeling and Data Analyst Intern](https://go.vansh.nyc/1Rw?s=y) | Software Engineering | US | Summer 2027 | review required |
+| **Marvell** | [Hardware &amp; Design Verification Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1?utm_source=Simplify&ref=Simplify) | Software Engineering | US | Summer 2027 | review required |
+| **Medraai** | [Research Associate - Autonomous Platform \(Night Shift\)](https://jobs.ashbyhq.com/medraai/7b2fba8b-4074-4a38-9453-1ff9ef6ee259) | Robotics &amp; Embodied AI | US | None | review required |
+| **Midland States Bank** | [Service Center Engineer Intern, I.A.M.](https://go.vansh.nyc/1Rk?s=y) | Software Engineering | US | Summer 2027 | review required |
+| **Moog** | [Electrical Engineer Intern - FPGA Design](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Electrical-Engineering---FPGA-Design_R-26-21620?utm_source=Simplify&ref=Simplify) | Hardware / EE | US | Ambiguous | review required |
+| **Motorola Solutions** | [Data Scientist Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024?utm_source=Simplify&ref=Simplify) | Data | US | Summer 2027 | review required |
 
-_64 more are in [tracker.csv](tracker.csv)._
+_46 more are in [tracker.csv](tracker.csv)._
 
 ## Browse by category
 
 Every category is listed the same way. Live geography reflects what official feeds expose today; the worldwide career-hub and academic watchlists are kept separately in [manual_checks.md](manual_checks.md).
 
-### Software Engineering (2364 live)
+### Software Engineering (2345 live)
 
 | Company | Role | Region | Focus | Company signal | Equity signal |
 |--|--|--|--|--|--|
@@ -148,6 +148,7 @@ Every category is listed the same way. Live geography reflects what official fee
 | **Amazon** | [Software Development Engineer Intern, Amazon Leo 🇺🇸](https://go.vansh.nyc/hR?s=y) | US |  | unknown | unknown |
 | **Amazon** | [Software Development Engineer Intern, Annapurna Labs](https://go.vansh.nyc/17u?s=y) | US |  | unknown | unknown |
 | **Amazon** | [Software Engineer Intern](https://go.vansh.nyc/Eh?s=y) | US |  | unknown | unknown |
+| **Amazon** | [Software Engineering Intern](https://go.vansh.nyc/1Sa?s=y) | US |  | unknown | unknown |
 | **Anthropic** | [Research Associate, Biology](https://job-boards.greenhouse.io/anthropic/jobs/5285248008) | US | research | unknown | unknown |
 | **Apple** | [Applied Data Solutions Program Intern](https://go.vansh.nyc/17v?s=y) | US |  | unknown | unknown |
 | **Apple** | [Hardware Engineering Intern](https://go.vansh.nyc/1tl?s=y) | US |  | unknown | unknown |
@@ -159,8 +160,8 @@ Every category is listed the same way. Live geography reflects what official fee
 | **DRW** | [AI/ML Research Intern](https://go.vansh.nyc/5o?s=y) | Unknown | research | unknown | unknown |
 | **DRW** | [Software Developer Intern](https://go.vansh.nyc/5t?s=y) | US |  | unknown | unknown |
 | **DRW** | [Software Developer Intern](https://go.vansh.nyc/5s?s=y) | Unknown |  | unknown | unknown |
-| **DRW** | [Software Developer Intern](https://job-boards.greenhouse.io/drweng/jobs/8020364) | Netherlands |  | unknown | unknown |
 | **DRW** | [Software Developer Intern](https://job-boards.greenhouse.io/drweng/jobs/7942281) | UK |  | unknown | unknown |
+| **DRW** | [Software Developer Intern](https://job-boards.greenhouse.io/drweng/jobs/8020364) | Netherlands |  | unknown | unknown |
 | **DRW** | [Software Developer Intern - Industrial Placement](https://job-boards.greenhouse.io/drwuniversityjobs/jobs/7364884) | UK |  | unknown | unknown |
 | **Five Rings** | [Software Developer Intern 🇺🇸](https://job-boards.greenhouse.io/fiveringsllc/jobs/5349707008) | US |  | unknown | unknown |
 | **Google** | [Software Engineering Intern, BS \(Summer 2027\)](https://www.google.com/about/careers/applications/jobs/results/85564713261245126-software-engineering-intern/) | US |  | unknown | unknown |
@@ -178,9 +179,8 @@ Every category is listed the same way. Live geography reflects what official fee
 | **Microsoft** | [Software Engineer Intern, CoreAI](https://go.vansh.nyc/5H?s=y) | US / Global |  | unknown | unknown |
 | **Microsoft** | [Software Engineer Intern, Fullstack Product \(Web + Services\)](https://go.vansh.nyc/1No?s=y) | US |  | unknown | unknown |
 | **Microsoft** | [Software Engineer Intern, Fullstack Product \(Web + Services\)](https://go.vansh.nyc/5M?s=y) | US / Global |  | unknown | unknown |
-| **Microsoft** | [Software Engineer Intern, Teamwork Experiences](https://go.vansh.nyc/1dY?s=y) | US |  | unknown | unknown |
 
-_2324 more are in [tracker.csv](tracker.csv)._
+_2305 more are in [tracker.csv](tracker.csv)._
 
 ### Robotics & Embodied AI (463 live)
 
@@ -188,7 +188,6 @@ _2324 more are in [tracker.csv](tracker.csv)._
 |--|--|--|--|--|--|
 | **Amazon** | [Frontier AI &amp; Robotics Intern](https://go.vansh.nyc/eL?s=y) | US |  | unknown | unknown |
 | **Amazon** | [Software Development Engineer Intern, Robotics](https://go.vansh.nyc/Mg?s=y) | US |  | unknown | unknown |
-| **Amazon** | [Software Development Engineer Intern, Robotics](https://go.vansh.nyc/17r?s=y) | Canada |  | unknown | unknown |
 | **NVIDIA** | [Autonomous Vehicles and Robotics Intern](https://go.vansh.nyc/12h?s=y) | US | autonomy | unknown | unknown |
 | **🔥 Amazon** | [Hardware Development Engineer Intern Co-op - Robotics](https://amazon.jobs/en/jobs/10535282/hardware-development-engineer-intern-co-op-robotics-2027?utm_source=Simplify&ref=Simplify) | US |  | unknown | unknown |
 | **🔥 Amazon** | [Robotics Applied Scientist 2 Intern - Robotics 🎓](https://amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states?utm_source=Simplify&ref=Simplify) | US |  | unknown | unknown |
@@ -203,8 +202,8 @@ _2324 more are in [tracker.csv](tracker.csv)._
 | **The Allen Institute for AI** | [Research Intern - Robotics 🎓](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293641?utm_source=Simplify&ref=Simplify) | US | research | unknown | unknown |
 | **Waymo** | [2027 Summer Intern, BS/MS, Software Engineer, RO Performance team, Release Evaluation \(Simulation\)](https://careers.withwaymo.com/jobs?gh_jid=8214729) | Poland | autonomous vehicles | established | company-dependent |
 | **Waymo** | [2027 Summer Intern, MS/PhD, Machine Learning Engineer](https://careers.withwaymo.com/jobs?gh_jid=8223735) | US | autonomous vehicles | established | company-dependent |
-| **Waymo** | [2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations](https://careers.withwaymo.com/jobs?gh_jid=8304574) | US | autonomous vehicles | established | company-dependent |
 | **Waymo** | [2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations](https://careers.withwaymo.com/jobs?gh_jid=8243556) | US | autonomous vehicles | established | company-dependent |
+| **Waymo** | [2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations](https://careers.withwaymo.com/jobs?gh_jid=8304574) | US | autonomous vehicles | established | company-dependent |
 | **Waymo** | [2027 Summer Intern, MS/PhD, Perception, Machine Learning](https://careers.withwaymo.com/jobs?gh_jid=8227411) | US | autonomous vehicles | established | company-dependent |
 | **Waymo** | [2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform](https://careers.withwaymo.com/jobs?gh_jid=8240198) | US | autonomous vehicles | established | company-dependent |
 | **Waymo** | [2027 Summer Intern, MS/PhD, Software Engineer, Simulation Evaluation ML Model](https://careers.withwaymo.com/jobs?gh_jid=8221795) | US | autonomous vehicles | established | company-dependent |
@@ -226,10 +225,11 @@ _2324 more are in [tracker.csv](tracker.csv)._
 | **Waymo** | [2027 Summer Intern, PhD, Research, World Action Model](https://careers.withwaymo.com/jobs?gh_jid=8243732) | US | autonomous vehicles | established | company-dependent |
 | **Waymo** | [2027 Summer Intern, PhD, Research, World Modeling Evaluation](https://careers.withwaymo.com/jobs?gh_jid=8265173) | US | autonomous vehicles | established | company-dependent |
 | **Waymo** | [2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics](https://careers.withwaymo.com/jobs?gh_jid=8197899) | US | autonomous vehicles | established | company-dependent |
+| **Waymo** | [Software Engineer Intern, Multiverse](https://go.vansh.nyc/1qh?s=y) | US | autonomous vehicles | established | company-dependent |
 
 _423 more are in [tracker.csv](tracker.csv)._
 
-### Security (364 live)
+### Security (360 live)
 
 | Company | Role | Region | Focus | Company signal | Equity signal |
 |--|--|--|--|--|--|
@@ -274,9 +274,9 @@ _423 more are in [tracker.csv](tracker.csv)._
 | **Palantir** | [Software Engineer, New Grad](https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92/apply?utm_source=Simplify&ref=Simplify) | US | computer-vision,data-eng,infra,security,research,funded | unknown | unknown |
 | **Palantir** | [Software Engineer, New Grad](https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29/apply?utm_source=Simplify&ref=Simplify) | US | computer-vision,data-eng,infra,security,research,funded | unknown | unknown |
 
-_324 more are in [tracker.csv](tracker.csv)._
+_320 more are in [tracker.csv](tracker.csv)._
 
-### AI / ML (310 live)
+### AI / ML (290 live)
 
 | Company | Role | Region | Focus | Company signal | Equity signal |
 |--|--|--|--|--|--|
@@ -321,9 +321,9 @@ _324 more are in [tracker.csv](tracker.csv)._
 | **Palantir** | [Forward Deployed Software Engineer, New Grad - Commercial](https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728/apply?utm_source=Simplify&ref=Simplify) | US | autonomy,hardware,llm,computer-vision,infra,funded | unknown | unknown |
 | **Palantir** | [Forward Deployed Software Engineer, New Grad - Commercial](https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253) | South Korea | autonomy,hardware,llm,computer-vision,infra | unknown | unknown |
 
-_270 more are in [tracker.csv](tracker.csv)._
+_250 more are in [tracker.csv](tracker.csv)._
 
-### Data (279 live)
+### Data (275 live)
 
 | Company | Role | Region | Focus | Company signal | Equity signal |
 |--|--|--|--|--|--|
@@ -346,12 +346,13 @@ _270 more are in [tracker.csv](tracker.csv)._
 | **Notion** | [Software Engineer, Growth \(Early Career\)](https://jobs.ashbyhq.com/notion/297b4ece-765f-4eea-b1b8-46057cb6501f) | US | autonomy,infra,distributed,research | unknown | posting mentions equity |
 | **Snowflake** | [Software Engineer Intern AI/ML - Warsaw \(2027\)](https://jobs.ashbyhq.com/snowflake/418a8f32-1658-47d9-9450-ed3a6e947215) | Poland | data-eng,infra,distributed,research | unknown | unknown |
 | **Snowflake** | [Software Engineering Intern – Data Ingestion &amp; Platform Infrastructure \(Warsaw, Summer 2027\)](https://jobs.ashbyhq.com/snowflake/aada80b0-a940-4441-89c0-08d929db38a7) | Poland | manipulation,data-eng,infra,distributed | unknown | unknown |
-| **Stripe** | [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194285) | Canada | phd-position | unknown | unknown |
 | **Stripe** | [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194283) | US | phd-position | unknown | unknown |
+| **Stripe** | [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194285) | Canada | phd-position | unknown | unknown |
 | **84 Lumber** | [Business Intelligence Intern](https://go.vansh.nyc/1Qm?s=y) | US |  | unknown | unknown |
 | **ADT** | [Data, Analytics &amp; AI Intern 🛂](https://go.vansh.nyc/CW?s=y) | US |  | unknown | unknown |
 | **ASML** | [Data Scientist Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Data-Scientist_J-00356462?utm_source=Simplify&ref=Simplify) | US |  | unknown | unknown |
 | **AXA** | [Underwriting Data &amp; Analytics Intern](https://careers.axa.com/jobs/25498?icims=1&utm_source=Simplify&ref=Simplify) | US |  | unknown | unknown |
+| **AbbVie** | [Associate Data Engineer 1](https://jobs.smartrecruiters.com/AbbVie/3743990017239256?utm_source=Simplify&ref=Simplify) | US | data-eng | unknown | unknown |
 | **Acluinternships** | [Spring 2027 Graduate Intern, Product Design- Technology and Analytics Department](https://job-boards.greenhouse.io/acluinternships/jobs/8919915002) | US |  | unknown | unknown |
 | **Acluinternships** | [Spring 2027 Undergraduate Intern, Technology and Analytics Department- Educate Pod](https://job-boards.greenhouse.io/acluinternships/jobs/8919540002) | US |  | unknown | unknown |
 | **Addepar** | [Data Engineer Intern](https://job-boards.greenhouse.io/addepar1/jobs/8910327002?utm_source=Simplify&ref=Simplify) | US | data-eng | unknown | unknown |
@@ -363,14 +364,13 @@ _270 more are in [tracker.csv](tracker.csv)._
 | **Applied Materials** | [Data Scientist Intern](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Summer-2027-Data-Scientist-Intern--Bachelor-s--Austin--TX-_R2627409?utm_source=Simplify&ref=Simplify) | US |  | unknown | unknown |
 | **Applied Materials** | [Data Scientist Intern - Master's 🎓](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Scientist-Intern---Master-s--Santa-Clara--CA-_R2627691?utm_source=Simplify&ref=Simplify) | US |  | unknown | unknown |
 | **Ardian** | [Data Scientist Intern](https://go.vansh.nyc/9B?s=y) | US |  | unknown | unknown |
+| **Arkansas Blue Cross** | [Data Engineer Intern](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896?utm_source=Simplify&ref=Simplify) | US | data-eng | unknown | unknown |
 | **Artefactlinkedin** | [Data Scientist Intern - Paris](https://job-boards.greenhouse.io/artefactlinkedin/jobs/8785636002) | France |  | unknown | unknown |
 | **Artefactlinkedin** | [Intern Data Engineer Brazil](https://job-boards.greenhouse.io/artefactlinkedin/jobs/7306842002) | Brazil | data-eng | unknown | unknown |
-| **Artefactlinkedin** | [Intern Data Scientist Brazil](https://job-boards.greenhouse.io/artefactlinkedin/jobs/7322632002) | Brazil |  | unknown | unknown |
-| **Astera Labs** | [Data Analytics Intern](https://go.vansh.nyc/Ff?s=y) | US |  | unknown | unknown |
 
-_239 more are in [tracker.csv](tracker.csv)._
+_235 more are in [tracker.csv](tracker.csv)._
 
-### Quant / Finance (239 live)
+### Quant / Finance (238 live)
 
 | Company | Role | Region | Focus | Company signal | Equity signal |
 |--|--|--|--|--|--|
@@ -397,6 +397,7 @@ _239 more are in [tracker.csv](tracker.csv)._
 | **Hudson River Trading** | [FPGA Verification and Developer Intern](https://go.vansh.nyc/QI?s=y) | US | hardware | unknown | unknown |
 | **Hudson River Trading** | [Software Engineer Intern](https://go.vansh.nyc/3F?s=y) | US |  | unknown | unknown |
 | **Hudson River Trading** | [Software Engineering Intern \(Summer 2027, C++ / Python\)](https://www.hudsonrivertrading.com/hrt-job/software-engineering-internship-c-or-python-summer-2027/) | US |  | unknown | unknown |
+| **IMC Trading** | [2027 IMC PhD Fellowship](https://job-boards.eu.greenhouse.io/imc/jobs/5036172101) | US / UK / Netherlands / Hong Kong / Australia | phd-position,funded | unknown | unknown |
 | **IMC Trading** | [Deep Learning Research Intern - 2027 - Sydney](https://job-boards.eu.greenhouse.io/imc/jobs/4956547101) | Australia | research | unknown | unknown |
 | **IMC Trading** | [Deep Learning Research Intern - Summer 2027 - Amsterdam](https://job-boards.eu.greenhouse.io/imc/jobs/4912874101) | Netherlands | research | unknown | unknown |
 | **IMC Trading** | [Graduate Quantitative Researcher \(PhD\)](https://job-boards.eu.greenhouse.io/imc/jobs/4912325101) | US | phd-position | unknown | unknown |
@@ -413,11 +414,10 @@ _239 more are in [tracker.csv](tracker.csv)._
 | **IMC Trading** | [Software Engineer Intern \(Summer 2027\)](https://job-boards.eu.greenhouse.io/imc/jobs/4823924101) | US |  | unknown | unknown |
 | **IMC Trading** | [Software Engineer Intern 2027](https://job-boards.eu.greenhouse.io/imc/jobs/4941206101) | Hong Kong |  | unknown | unknown |
 | **IMC Trading** | [Software Engineer, Early Career](https://job-boards.eu.greenhouse.io/imc/jobs/4796143101) | US |  | unknown | unknown |
-| **IMC Trading** | [Trader Intern](https://job-boards.eu.greenhouse.io/imc/jobs/4939846101) | Netherlands |  | unknown | unknown |
 
-_199 more are in [tracker.csv](tracker.csv)._
+_198 more are in [tracker.csv](tracker.csv)._
 
-### Systems & Infra (234 live)
+### Systems & Infra (229 live)
 
 | Company | Role | Region | Focus | Company signal | Equity signal |
 |--|--|--|--|--|--|
@@ -462,7 +462,7 @@ _199 more are in [tracker.csv](tracker.csv)._
 | **Astro Mechanica** | [Test Engineering Intern](https://jobs.ashbyhq.com/Astro-Mechanica/06ecc8a2-5153-4257-8e54-eb9326a31982) | US | hardware,infra,research,phd-position,funded | unknown | unknown |
 | **Atlys** | [Launchpad Fellowship](https://jobs.ashbyhq.com/atlys/021f462b-dcab-4bd9-a861-4157fb23d11f) | US | infra,funded | unknown | unknown |
 
-_194 more are in [tracker.csv](tracker.csv)._
+_189 more are in [tracker.csv](tracker.csv)._
 
 ### Hardware / EE (207 live)
 
@@ -488,6 +488,7 @@ _194 more are in [tracker.csv](tracker.csv)._
 | **🔥 NVIDIA** | [ASIC Physical Design Engineer New Grad - Netlisting 🎓](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ASIC-Physical-Design-Engineer--Netlisting---New-College-Grad-2026_JR2017681?utm_source=Simplify&ref=Simplify) | US |  | unknown | unknown |
 | **🔥 NVIDIA** | [ASIC Physical Design and Timing Engineer – New College Grad 🎓](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ASIC-Timing-Engineer---New-College-Grad-2026_JR2013177?utm_source=Simplify&ref=Simplify) | US |  | unknown | unknown |
 | **🔥 NVIDIA** | [ASIC Verification Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/ASIC-Verification-Intern---Summer-2027_JR2027982?utm_source=Simplify&ref=Simplify) | Canada |  | unknown | unknown |
+| **🔥 NVIDIA** | [C++ Software Engineer New Grad - Chip Design Tools](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661?utm_source=Simplify&ref=Simplify) | US |  | unknown | unknown |
 | **🔥 NVIDIA** | [Low Power ASIC Engineer New Grad](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Low-Power-ASIC-Engineer---New-College-Grad-2027_JR2027850?utm_source=Simplify&ref=Simplify) | US |  | unknown | unknown |
 | **🔥 NVIDIA** | [VLSI CAD Timing Intern - Applied AI 🎓](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-CAD-Timing-Intern--Applied-AI---Summer-2027_JR2026799?utm_source=Simplify&ref=Simplify) | US | hardware | unknown | unknown |
 | **🔥 NVIDIA** | [VLSI Timing Methodology Intern 🎓](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-Timing-Methodology-Intern---Summer-2027_JR2026798?utm_source=Simplify&ref=Simplify) | US / Canada | hardware | unknown | unknown |
@@ -507,11 +508,10 @@ _194 more are in [tracker.csv](tracker.csv)._
 | **Verkada** | [Embedded Software Engineering Intern 2027](https://job-boards.greenhouse.io/verkada/jobs/5211595007) | US | hardware | unknown | unknown |
 | **AGCO** | [Embedded Software Engineer Intern](https://careers.agcocorp.com/job/Hesston-Embedded-Software-Engineering-Intern-Summer-2027-KS-67062/1440993300/?ats=successfactors&utm_source=Simplify&ref=Simplify) | US | hardware | unknown | unknown |
 | **ASML** | [Electrical Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electrical-Engineer_J-00358102?utm_source=Simplify&ref=Simplify) | US | hardware | unknown | unknown |
-| **ASML** | [Firmware Engineer Intern](https://go.vansh.nyc/1NN?s=y) | US | hardware | unknown | unknown |
 
 _167 more are in [tracker.csv](tracker.csv)._
 
-### Computational Science (100 live)
+### Computational Science (102 live)
 
 | Company | Role | Region | Focus | Company signal | Equity signal |
 |--|--|--|--|--|--|
@@ -541,6 +541,7 @@ _167 more are in [tracker.csv](tracker.csv)._
 | **ASML** | [AI &amp; Computational Science Intern 🎓](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--AI---Computational-Science--Virtual-Source_J-00359008?utm_source=Simplify&ref=Simplify) | US |  | unknown | unknown |
 | **Americanpublichealthassociation** | [Climate, Health and Equity Internship: 2027 spring term](https://job-boards.greenhouse.io/americanpublichealthassociation/jobs/4434254009) | US | climate | unknown | unknown |
 | **Antares Nuclear** | [Multiphysics Software Intern - Summer 2027](https://jobs.ashbyhq.com/Antares/922a527d-9826-446d-9aba-ffc611995830) | US | infra,research,climate,funded | unknown | unknown |
+| **Antares Nuclear** | [Nuclear Engineering Intern \(MS/PhD\) - Summer 2027](https://jobs.ashbyhq.com/Antares/749bf6f3-b376-4a5c-84d6-949691d194f8) | US | research,climate,phd-position,funded | unknown | unknown |
 | **Antares Nuclear** | [Nuclear Operations &amp; Licensing Engineering Intern - Summer 2027](https://jobs.ashbyhq.com/Antares/ec96a761-509f-44e9-90aa-e1fee5388aa1) | Unknown | research,climate,funded | unknown | unknown |
 | **Antares Nuclear** | [Quality Engineering Intern - Summer 2027](https://jobs.ashbyhq.com/Antares/9335fe9a-a994-4209-bd97-9a6070f4e94f) | US | hardware,research,climate,funded | unknown | unknown |
 | **Astro Mechanica** | [Aerodynamics Engineer \(Early Career\)](https://jobs.ashbyhq.com/Astro-Mechanica/3211c29b-caac-427a-9f8d-1e5e60f7684d) | US | hardware,infra,research | unknown | posting mentions equity |
@@ -554,9 +555,8 @@ _167 more are in [tracker.csv](tracker.csv)._
 | **Booz Allen Hamilton** | [Quantum Computing Research Intern](https://go.vansh.nyc/1qt?s=y) | US | research | unknown | unknown |
 | **CAS** | [Cheminformatics Scientist Intern](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=2225e962-d694-4585-a937-82c9c01b6337&utm_source=Simplify&ref=Simplify) | US |  | unknown | unknown |
 | **CAS** | [Product Management in AI for Chemistry Fellow](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f0600bf5-5242-4565-9d1a-021544b8fca1&utm_source=Simplify&ref=Simplify) | US |  | unknown | unknown |
-| **Commonwealth Fusion Systems** | [Intern - Cryogenics Engineer - Spring 2027](https://jobs.lever.co/cfsenergy/12638cfd-8bad-40b5-88b4-1fe3b21aec8f) | US | controls,hardware,research,phd-position | unknown | unknown |
 
-_60 more are in [tracker.csv](tracker.csv)._
+_62 more are in [tracker.csv](tracker.csv)._
 
 ### HCI / XR (11 live)
 
@@ -608,8 +608,8 @@ The company signal is a discovery aid, not a prediction. Private-company options
 | **Amazon** | [Software Development Engineer Intern, Embedded Systems](https://go.vansh.nyc/g0?s=y) | Hardware / EE | US | Summer 2027 | review required |
 | **Amazon** | [Software Development Engineer Intern, Machine Learning/Automated Reasoning](https://go.vansh.nyc/10y?s=y) | AI / ML | US | Summer 2027 | review required |
 | **Amazon** | [Software Development Engineer Intern, Robotics](https://go.vansh.nyc/Mg?s=y) | Robotics &amp; Embodied AI | US | Summer 2027 | review required |
-| **Amazon** | [Software Development Engineer Intern, Robotics](https://go.vansh.nyc/17r?s=y) | Robotics &amp; Embodied AI | Canada | Summer 2027 | review required |
 | **Amazon** | [Software Engineer Intern](https://go.vansh.nyc/Eh?s=y) | Software Engineering | US | Summer 2027 | review required |
+| **Amazon** | [Software Engineering Intern](https://go.vansh.nyc/1Sa?s=y) | Software Engineering | US | Summer 2027 | review required |
 | **Anthropic** | [Research Associate, Biology](https://job-boards.greenhouse.io/anthropic/jobs/5285248008) | Software Engineering | US | Unknown | review required |
 | **Apple** | [Applied Data Solutions Program Intern](https://go.vansh.nyc/17v?s=y) | Software Engineering | US | Summer 2027 | review required |
 | **Apple** | [Hardware Engineering Intern](https://go.vansh.nyc/1tl?s=y) | Software Engineering | US | Summer 2027 | review required |
@@ -632,8 +632,8 @@ The company signal is a discovery aid, not a prediction. Private-company options
 | **DRW** | [Quantitative Trading Analyst Intern](https://job-boards.greenhouse.io/drweng/jobs/7957243) | Quant / Finance | UK | None | review required |
 | **DRW** | [Software Developer Intern](https://go.vansh.nyc/5t?s=y) | Software Engineering | US | Summer 2027 | review required |
 | **DRW** | [Software Developer Intern](https://go.vansh.nyc/5s?s=y) | Software Engineering | Unknown | Summer 2027 | review required |
-| **DRW** | [Software Developer Intern](https://job-boards.greenhouse.io/drweng/jobs/8020364) | Software Engineering | Netherlands | None | review required |
 | **DRW** | [Software Developer Intern](https://job-boards.greenhouse.io/drweng/jobs/7942281) | Software Engineering | UK | None | review required |
+| **DRW** | [Software Developer Intern](https://job-boards.greenhouse.io/drweng/jobs/8020364) | Software Engineering | Netherlands | None | review required |
 | **DRW** | [Software Developer Intern - Industrial Placement](https://job-boards.greenhouse.io/drwuniversityjobs/jobs/7364884) | Software Engineering | UK | None | review required |
 | **Five Rings** | [Quantitative Trader Intern \(Summer 2027\)](https://job-boards.greenhouse.io/fiveringsllc/jobs/5139668008) | Quant / Finance | US | Summer 2027 | review required |
 | **Five Rings** | [Software Developer Intern 🇺🇸](https://job-boards.greenhouse.io/fiveringsllc/jobs/5349707008) | Software Engineering | US | Summer 2027 | review required |
@@ -644,6 +644,7 @@ The company signal is a discovery aid, not a prediction. Private-company options
 | **Hudson River Trading** | [FPGA Verification and Developer Intern](https://go.vansh.nyc/QI?s=y) | Quant / Finance | US | Summer 2027 | review required |
 | **Hudson River Trading** | [Software Engineer Intern](https://go.vansh.nyc/3F?s=y) | Quant / Finance | US | Summer 2027 | review required |
 | **Hudson River Trading** | [Software Engineering Intern \(Summer 2027, C++ / Python\)](https://www.hudsonrivertrading.com/hrt-job/software-engineering-internship-c-or-python-summer-2027/) | Quant / Finance | US | Summer 2027 | review required |
+| **IMC Trading** | [2027 IMC PhD Fellowship](https://job-boards.eu.greenhouse.io/imc/jobs/5036172101) | Quant / Finance | US / UK / Netherlands / Hong Kong / Australia | 2027 | review required |
 | **IMC Trading** | [Deep Learning Research Intern - 2027 - Sydney](https://job-boards.eu.greenhouse.io/imc/jobs/4956547101) | Quant / Finance | Australia | 2027 | review required |
 | **IMC Trading** | [Deep Learning Research Intern - Summer 2027 - Amsterdam](https://job-boards.eu.greenhouse.io/imc/jobs/4912874101) | Quant / Finance | Netherlands | Summer 2027 | review required |
 | **IMC Trading** | [Graduate Quantitative Researcher \(PhD\)](https://job-boards.eu.greenhouse.io/imc/jobs/4912325101) | Quant / Finance | US | Unknown | review required |
@@ -681,7 +682,6 @@ The company signal is a discovery aid, not a prediction. Private-company options
 | **Jump Trading** | [Campus Crypto Researcher \(Intern\)](https://www.jumptrading.com/hr/job?gh_jid=7362318) | Quant / Finance | UK | Unknown | review required |
 | **Jump Trading** | [Campus Data Engineer \(Intern\)](https://www.jumptrading.com/hr/job?gh_jid=8002998) | Quant / Finance | US | Unknown | review required |
 | **Jump Trading** | [Campus Python Software Engineer \(Intern\)](https://www.jumptrading.com/hr/job?gh_jid=8027923) | Quant / Finance | China / Hong Kong | Unknown | review required |
-| **Jump Trading** | [Campus Quantitative Researcher \(Intern\)](https://www.jumptrading.com/hr/job?gh_jid=8010307) | Quant / Finance | Netherlands | Unknown | review required |
 
 _579 more are in [tracker.csv](tracker.csv)._
 

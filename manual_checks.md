@@ -1,4 +1,4 @@
-# Manual Check List — 2026-12-03
+# Manual Check List — 2026-12-04
 These are career hubs, not confirmed open jobs. Check the official page directly.
 Use the local cockpit or private autoapply database to record your decision; personal application history is not written to tracker.csv.
 
@@ -126,23 +126,20 @@ Roles previously seen only in these sources remain stale; they are not marked cl
 - **Greenhouse/Carbon Robotics**: HTTP Error 404: Not Found
 - **Greenhouse/Aninebing**: HTTP Error 404: Not Found
 - **Greenhouse/Apera AI**: HTTP Error 404: Not Found
+- **Greenhouse/Apolloio**: HTTP Error 404: Not Found
 - **Greenhouse/Artefact**: degraded: parsed zero roles unexpectedly
 - **Greenhouse/Artefact**: HTTP Error 404: Not Found
-- **Greenhouse/Automatticcareers**: HTTP Error 404: Not Found
 - **Greenhouse/Beamtherapeutics**: degraded: parsed zero roles unexpectedly
-- **Greenhouse/Carbonfuture**: HTTP Error 404: Not Found
 - **Greenhouse/Cclfg**: degraded: parsed zero roles unexpectedly
 - **Greenhouse/Doctolib**: HTTP Error 404: Not Found
-- **Greenhouse/Emotainizioengage**: HTTP Error 429: Too Many Requests
-- **Greenhouse/Enavatecareers**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Encora10**: HTTP Error 429: Too Many Requests
-- **Greenhouse/Encoura**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Energycx**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Energyhub**: HTTP Error 429: Too Many Requests
+- **Greenhouse/Energysolutions**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Engelhart**: HTTP Error 429: Too Many Requests
+- **Greenhouse/Engineersgate**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Enova**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Ensco**: HTTP Error 429: Too Many Requests
-- **Greenhouse/Enterpret**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Enveritas**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Enviva**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Eqtcorporation**: HTTP Error 429: Too Many Requests
@@ -240,7 +237,7 @@ Roles previously seen only in these sources remain stale; they are not marked cl
 - **Greenhouse/Inter**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Geotab**: HTTP Error 429: Too Many Requests
 - **Greenhouse/InterSystems**: HTTP Error 429: Too Many Requests
-- **Greenhouse/Inversionspace**: HTTP Error 429: Too Many Requests
+- **Greenhouse/Inversion Space**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Iterativehealth**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Jensenhughes**: HTTP Error 429: Too Many Requests
 - **Greenhouse/Jetzero**: HTTP Error 429: Too Many Requests
@@ -482,7 +479,7 @@ Roles previously seen only in these sources remain stale; they are not marked cl
 - **Ashby/Alpic**: HTTP Error 404: Not Found
 - **Ashby/Arch**: HTTP Error 404: Not Found
 - **Ashby/Beaconsoftware**: HTTP Error 404: Not Found
-- **Ashby/Bio**: HTTP Error 404: Not Found
+- **Ashby/Brain Co.**: degraded: parsed zero roles unexpectedly
 - **Ashby/Chainlink Labs**: HTTP Error 404: Not Found
 - **Ashby/Espresso**: HTTP Error 404: Not Found
 - **Ashby/EvenUp**: HTTP Error 404: Not Found
